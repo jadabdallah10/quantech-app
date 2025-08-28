@@ -1,0 +1,14 @@
+# Java
+/clientapp/target/
+/clientapp/.idea/
+/clientapp/.classpath
+/clientapp/.project
+
+# Node
+/client-frontend/node_modules/
+/client-frontend/build/
+/client-frontend/.env
+
+# General
+*.log
+*.DS_Store
